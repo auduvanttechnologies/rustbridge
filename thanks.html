@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welcome to RustBridge Pro</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314161a'/%3E%3Cpath d='M6 21c4-9 16-9 20 0' stroke='%23e8743b' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3Cpath d='M9 21v4M23 21v4M16 15v10' stroke='%23e8743b' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #0f1114;
+    --panel: #171a1f;
+    --panel-2: #1d2128;
+    --line: #2a2f37;
+    --text: #e7e9ec;
+    --muted: #9aa3ad;
+    --rust: #e8743b;
+    --rust-soft: rgba(232, 116, 59, 0.12);
+    --java: #5b9bd5;
+    --ok: #5fbf7f;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: var(--rust); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  code, pre { font-family: var(--mono); }
+
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(15, 17, 20, 0.88); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  .brand { display: flex; align-items: center; gap: 10px; color: var(--text); font-weight: 700; letter-spacing: -0.01em; }
+  .brand:hover { text-decoration: none; }
+  .brand svg { width: 26px; height: 26px; }
+  .navlinks { display: flex; gap: 24px; font-size: 14px; }
+  .navlinks a { color: var(--muted); }
+  .navlinks a:hover { color: var(--text); text-decoration: none; }
+
+    main { padding: 96px 0 120px; }
+  h1 { font-size: clamp(34px, 5vw, 52px); line-height: 1.1; letter-spacing: -0.03em; margin: 18px 0 16px; }
+  h1 em { font-style: normal; color: var(--rust); }
+  .pill { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ok); background: rgba(95, 191, 127, 0.12); border: 1px solid rgba(95, 191, 127, 0.3); padding: 4px 10px; border-radius: 999px; }
+  p { color: var(--muted); max-width: 60ch; font-size: 18px; }
+  .term { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; max-width: 620px; font-family: var(--mono); font-size: 14px; margin: 28px 0; }
+  .term div { padding: 3px 0; }
+  .term .p { color: var(--rust); user-select: none; margin-right: 8px; }
+  .term .c { color: var(--muted); }
+  footer { border-top: 1px solid var(--line); padding: 28px 0; font-size: 13px; color: var(--muted); }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="/">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1d2128"/><path d="M6 21c4-9 16-9 20 0" stroke="#e8743b" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M9 21v4M23 21v4M16 15v10" stroke="#e8743b" stroke-width="3" stroke-linecap="round"/></svg>
+      RustBridge
+    </a>
+    <div class="navlinks">
+      <a href="/#how">How it works</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/#privacy">Privacy</a>
+      <a class="keep" href="https://github.com/auduvanttechnologies/rustbridge">GitHub</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <div class="wrap">
+    <span class="pill">Payment received</span>
+    <h1>You're on <em>RustBridge Pro.</em></h1>
+    <p>Thanks for supporting RustBridge. Pro is active on your account now: unlimited translations and no line limit. Your receipt is on its way to your email.</p>
+    <div class="term">
+      <div><span class="p">$</span>rustbridge whoami <span class="c"># check your plan</span></div>
+      <div><span class="p">$</span>rustbridge translate MyProgram.ts</div>
+      <div><span class="p">$</span>rustbridge billing <span class="c"># cancel, change card, invoices</span></div>
+    </div>
+    <p>If <code>whoami</code> still says free, give it a minute and try again. Still stuck? <a href="https://github.com/auduvanttechnologies/rustbridge/issues">Open an issue on GitHub</a>.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 <a href="https://www.auduvanttechnologies.com">Auduvant Technologies</a></span>
+    <span>RustBridge is an independent project and is not affiliated with the Rust Foundation or Oracle.</span>
+  </div>
+</footer>
+
+</body>
+</html>
