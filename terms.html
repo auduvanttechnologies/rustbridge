@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Service · RustBridge</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314161a'/%3E%3Cpath d='M6 21c4-9 16-9 20 0' stroke='%23e8743b' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3Cpath d='M9 21v4M23 21v4M16 15v10' stroke='%23e8743b' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #0f1114;
+    --panel: #171a1f;
+    --panel-2: #1d2128;
+    --line: #2a2f37;
+    --text: #e7e9ec;
+    --muted: #9aa3ad;
+    --rust: #e8743b;
+    --rust-soft: rgba(232, 116, 59, 0.12);
+    --java: #5b9bd5;
+    --ok: #5fbf7f;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: var(--rust); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  code, pre { font-family: var(--mono); }
+
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(15, 17, 20, 0.88); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  .brand { display: flex; align-items: center; gap: 10px; color: var(--text); font-weight: 700; letter-spacing: -0.01em; }
+  .brand:hover { text-decoration: none; }
+  .brand svg { width: 26px; height: 26px; }
+  .navlinks { display: flex; gap: 24px; font-size: 14px; }
+  .navlinks a { color: var(--muted); }
+  .navlinks a:hover { color: var(--text); text-decoration: none; }
+
+    main { padding: 96px 0 120px; }
+  h1 { font-size: clamp(34px, 5vw, 52px); line-height: 1.1; letter-spacing: -0.03em; margin: 18px 0 16px; }
+  h1 em { font-style: normal; color: var(--rust); }
+  .pill { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ok); background: rgba(95, 191, 127, 0.12); border: 1px solid rgba(95, 191, 127, 0.3); padding: 4px 10px; border-radius: 999px; }
+  p { color: var(--muted); max-width: 60ch; font-size: 18px; }
+  .term { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; max-width: 620px; font-family: var(--mono); font-size: 14px; margin: 28px 0; }
+  .term div { padding: 3px 0; }
+  .term .p { color: var(--rust); user-select: none; margin-right: 8px; }
+  .term .c { color: var(--muted); }
+  footer { border-top: 1px solid var(--line); padding: 28px 0; font-size: 13px; color: var(--muted); }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .legal { padding: 72px 0 96px; }
+  .legal .wrap { max-width: 760px; }
+  .legal h1 { font-size: 40px; }
+  .legal h2 { font-size: 20px; margin: 36px 0 8px; letter-spacing: -0.01em; }
+  .legal p, .legal li { font-size: 16px; color: var(--muted); max-width: none; }
+  .legal ul { padding-left: 20px; }
+  .legal b { color: var(--text); }
+  .legal .updated { font-size: 14px; margin-top: -6px; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="/">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1d2128"/><path d="M6 21c4-9 16-9 20 0" stroke="#e8743b" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M9 21v4M23 21v4M16 15v10" stroke="#e8743b" stroke-width="3" stroke-linecap="round"/></svg>
+      RustBridge
+    </a>
+    <div class="navlinks">
+      <a href="/#how">How it works</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/#privacy">Privacy</a>
+      <a class="keep" href="https://github.com/auduvanttechnologies/rustbridge">GitHub</a>
+    </div>
+  </div>
+</nav>
+
+<main class="legal">
+  <div class="wrap">
+    <h1>Terms of Service</h1>
+    <p class="updated">Last updated December 3, 2026</p>
+
+    <p>These terms cover your use of RustBridge, a command-line tool and online service made by Auduvant Technologies LLC, a Michigan company ("we", "us"). By using RustBridge you agree to them. If you use it for a company, you agree for that company.</p>
+
+    <h2>1. What RustBridge does</h2>
+    <p>RustBridge translates Java, TypeScript and JavaScript source files into Rust using AI models, then compiles and runs the result on your computer and asks the model to repair it until it compiles and its output matches your original program. The AI does the translating, so results can be wrong in ways that tests don't show. Review generated code before you rely on it.</p>
+
+    <h2>2. Accounts</h2>
+    <p>You sign in with GitHub. Keep your RustBridge key private, like a password; you're responsible for what's done with it. One person per account. We can suspend accounts that break these terms or abuse the service.</p>
+
+    <h2>3. Plans</h2>
+    <ul>
+      <li><b>Free:</b> 3 translations a month, files up to 300 lines.</li>
+      <li><b>Pro:</b> $15 a month per person, plus any applicable tax. Includes 200 translations a month with no line limit. A translation is one file, including its repairs. Unused translations don't roll over.</li>
+      <li><b>Your own key:</b> no RustBridge charge; your Anthropic account is billed for its usage.</li>
+    </ul>
+    <p>We may pause the free plan when its monthly budget runs out.</p>
+
+    <h2>4. Pro subscription, automatic renewal and cancellation</h2>
+    <p><b>Pro renews automatically.</b> When you subscribe, you're charged $15 plus any applicable tax right away, and again every month on the same date until you cancel. You agree to this when you check out.</p>
+    <p><b>Cancel anytime, online.</b> Run <code>rustbridge billing</code> and choose Cancel, or manage the subscription at <a href="https://link.com">link.com</a>. Cancelling stops future charges. You keep Pro until the end of the month you've already paid for, then your account returns to the free plan.</p>
+    <p><b>Who sells it.</b> Payments are handled by Stripe. Pro is sold through Link, Stripe's merchant of record, which processes your payment, collects tax, and sends your receipts. Your card statement shows LINK.COM followed by RUSTBRIDGE.</p>
+    <p><b>Refunds.</b> Monthly fees aren't refunded for partly used months, except where the law requires it. If something went wrong with a charge, contact us through the support address on your receipt and we'll make it right.</p>
+    <p><b>Price changes.</b> If the price of Pro changes, we'll email you before it applies to your next renewal, and you can cancel before then.</p>
+    <p><b>Failed payments.</b> If a renewal payment fails, Stripe retries it. If it keeps failing, the subscription ends and your account returns to the free plan.</p>
+
+    <h2>5. Your code</h2>
+    <p>You keep all rights to the code you translate and to the Rust that RustBridge produces for you. You must have the right to send the code you submit. We send your source to the AI model for each request and don't store it. We keep usage records (counts, timings, pass or fail) to run the service and enforce plan limits. See <a href="/#privacy">Privacy</a>.</p>
+
+    <h2>6. Fair use</h2>
+    <p>Don't use RustBridge to break the law, to submit code you don't have the right to use, to attack or overload the service, or to resell access to it. Don't try to get around plan limits or extract the service's prompts.</p>
+
+    <h2>7. No warranty</h2>
+    <p>RustBridge is provided "as is". We don't promise that translations are correct, complete, secure or fit for a particular purpose, or that the service will always be available.</p>
+
+    <h2>8. Limit of liability</h2>
+    <p>To the extent the law allows, we aren't liable for indirect or consequential losses, and our total liability for any claim is limited to what you paid us in the 12 months before the claim.</p>
+
+    <h2>9. Changes</h2>
+    <p>We may update these terms. If a change is significant, we'll tell you by email or in the CLI before it takes effect. Using RustBridge after that means you accept the new terms.</p>
+
+    <h2>10. Law</h2>
+    <p>These terms are governed by the laws of the State of Michigan, USA, except where your local consumer protection law gives you rights that can't be waived.</p>
+
+    <h2>11. Contact</h2>
+    <p>Questions about these terms or your subscription: use the support address on your receipt, or <a href="https://github.com/auduvanttechnologies/rustbridge/issues">open an issue on GitHub</a>.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 <a href="https://www.auduvanttechnologies.com">Auduvant Technologies</a></span>
+    <span>RustBridge is an independent project and is not affiliated with the Rust Foundation or Oracle.</span>
+  </div>
+</footer>
+
+</body>
+</html>
